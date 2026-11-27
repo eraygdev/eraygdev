@@ -2,17 +2,25 @@
   <img src="./assets/banner1.png" alt="Reta — Eray G." width="100%" />
 </div>
 
+<br/>
+
 <div align="center">
-  <a href="https://www.linkedin.com/in/eraygdev">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="42" alt="LinkedIn" />
   </a>
-  <a href="mailto:retadeveloper@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:YOUR_EMAIL@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="42" alt="Gmail" />
   </a>
-  <a href="https://www.instagram.com/eray.g_">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME" target="_blank">
+    <img src="https://skillicons.dev/icons?i=instagram&theme=dark" height="42" alt="Instagram" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=eraygdev&style=for-the-badge&color=1f2937&label=Profile+Views" alt="Profile Views" />
+</div>
+
+<div align="center">
+  <br/>
+  <img src="https://komarev.com/ghpvc/?username=eraygdev&style=flat-square&color=1f2937&label=Profile+Views" alt="Profile Views" />
 </div>
 
 <br/>
