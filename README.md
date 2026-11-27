@@ -1,19 +1,19 @@
 <div align="center">
-  <img src="./assets/banner.png" alt="Reta — Eray G." width="100%" />
+  <img src="./assets/banner1.png" alt="Reta — Eray G." width="100%" />
 </div>
 
 <br/>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
+  <a href="https://www.linkedin.com/in/eraygdev" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="42" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="mailto:YOUR_EMAIL@gmail.com">
+  <a href="mailto:retadeveloper@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="42" alt="Gmail" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME" target="_blank">
+  <a href="https://www.instagram.com/eray.g_" target="_blank">
     <img src="https://skillicons.dev/icons?i=instagram&theme=dark" height="42" alt="Instagram" />
   </a>
 </div>
